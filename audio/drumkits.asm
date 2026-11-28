@@ -6,6 +6,7 @@ Drumkits:
 	dw Drumkit4
 	dw Drumkit5
 	dw FunkDrums
+	dw AcousticDrums
 
 Drumkit0:
 	dw Drum00
@@ -105,6 +106,20 @@ FunkDrums:
 	dw SmoothKick
 	dw A0Snare3
 	dw Snare2
+AcousticDrums:
+	dw Drum00
+	dw Drum00
+	dw Drum00
+	dw A0Kick
+	dw Drum00
+	dw SmoothSnare2
+	dw A0Kick3
+	dw FunkyCrash
+	dw SmoothSnare
+	dw SmoothHat
+	dw SmoothKick
+	dw A0Kick2
+	dw Bongo1
 
 Drum00:
 	noise_note 32, 1, 1, 0
@@ -290,11 +305,6 @@ A0Snare2:
 	noise_note 32, 2, 7, 50
 	sound_ret
 
-A0Snare3:
-	noise_note 32, 7, 1, 50
-	noise_note 32, 4, 7, 50
-	sound_ret
-
 A0Kick:
 	noise_note 16, 15, 7, 138
 	noise_note 32, 9, 4, 169
@@ -310,6 +320,33 @@ LoTom:
 	sound_ret
 
 SmoothKick:
-	noise_note 32, 7, 3, 139
-	noise_note 32, 3, 2, 0
+	noise_note 64, 14, 2, 151
+	sound_ret
+
+A0Snare3:
+	noise_note 32, 7, 1, 50
+	noise_note 32, 4, 7, 50
+	sound_ret
+
+SmoothSnare2:
+	noise_note 16, 3, 2, 36
+	noise_note 32, 7, 1, 33
+	sound_ret
+
+A0Kick3:
+	noise_note 16, 8, 7, 138
+	noise_note 32, 7, 3, 169
+	sound_ret
+
+SmoothSnare:
+	noise_note 16, 3, 2, 36
+	noise_note 32, 4, 5, 33
+	sound_ret
+
+SmoothHat:
+	noise_note 32, 4, 1, 2
+	sound_ret
+
+Bongo1:
+	noise_note 5, 5, 1, 117
 	sound_ret
