@@ -183,7 +183,11 @@ INCLUDE "audio/music/SixIsland.asm"
 INCLUDE "audio/music/Stadium2TeamSelect.asm"
 INCLUDE "audio/music/MtMoonCrater.asm"
 INCLUDE "audio/music/NorthernCave.asm"
+
+SECTION "New Songs 3", ROMX
+
 INCLUDE "audio/music/RuddyVolcano.asm"
+
 
 SECTION "Sound Effects", ROMX
 
