@@ -2379,7 +2379,7 @@ DonphanEvosAttacks:
 	db 0 ; no more level-up moves
 
 Porygon2EvosAttacks:
-	dbbw EVOLVE_TRADE, DUBIOUS_DISK, PORYGON_Z
+	dbww EVOLVE_TRADE, DUBIOUS_DISK, PORYGON_Z
 	db 0 ; no more evolutions
 	dbw 1, CONVERSION2
 	dbw 1, TACKLE

@@ -310,7 +310,7 @@ CharmanderEvosAttacks:
 
 CharmeleonEvosAttacks:
 	dbbw EVOLVE_LEVEL, 36, CHARIZARD
-	dbbw EVOLVE_TRADE, METAL_COAT, CHARMADA
+	dbww EVOLVE_TRADE, METAL_COAT, CHARMADA
 	db 0 ; no more evolutions
 	dbw 1, SCRATCH
 	dbw 1, GROWL
@@ -738,7 +738,7 @@ PikachuEvosAttacks:
 	db 0 ; no more level-up moves
 
 RaichuEvosAttacks:
-	dbbw EVOLVE_TRADE, -1, GOROCHU ; due to being a starter, moveset update
+	dbww EVOLVE_TRADE, -1, GOROCHU ; due to being a starter, moveset update
 	db 0 ; no more evolutions
 	dbw 1, THUNDERSHOCK
 	dbw 1, GROWL
@@ -1383,7 +1383,7 @@ MankeyEvosAttacks:
 	db 0 ; no more level-up moves
 
 PrimeapeEvosAttacks:
-	dbbw EVOLVE_TRADE, -1, ANNIHILAPE ; funny
+	dbww EVOLVE_TRADE, -1, ANNIHILAPE ; funny
 	db 0 ; no more evolutions
 	dbw 1, SCRATCH
 	dbw 1, LEER
@@ -1480,7 +1480,7 @@ PoliwagEvosAttacks:
 
 PoliwhirlEvosAttacks:
 	dbww EVOLVE_ITEM, WATER_STONE, POLIWRATH
-	dbbw EVOLVE_TRADE, KINGS_ROCK, POLITOED
+	dbww EVOLVE_TRADE, KINGS_ROCK, POLITOED
 	dbww EVOLVE_ITEM, HEART_STONE, POLITOED
 	db 0 ; no more evolutions
 	dbw 1, BUBBLE
@@ -1531,7 +1531,7 @@ AbraEvosAttacks:
 	db 0 ; no more level-up moves
 
 KadabraEvosAttacks:
-	dbbw EVOLVE_TRADE, -1, ALAKAZAM
+	dbww EVOLVE_TRADE, -1, ALAKAZAM
 	db 0 ; no more evolutions
 	dbw 1, TELEPORT
 	dbw 1, CONFUSION
@@ -1583,7 +1583,7 @@ MachopEvosAttacks:
 	db 0 ; no more level-up moves
 
 MachokeEvosAttacks:
-	dbbw EVOLVE_TRADE, -1, MACHAMP
+	dbww EVOLVE_TRADE, -1, MACHAMP
 	db 0 ; no more evolutions
 	dbw 1, LOW_KICK
 	dbw 1, LEER
@@ -1786,7 +1786,7 @@ GeodudeEvosAttacks:
 	db 0 ; no more level-up moves
 
 GravelerEvosAttacks:
-	dbbw EVOLVE_TRADE, -1, GOLEM
+	dbww EVOLVE_TRADE, -1, GOLEM
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 6, DEFENSE_CURL
@@ -1885,7 +1885,7 @@ BalumbaEvosAttacks:
 
 SlowpokeEvosAttacks:
 	dbbw EVOLVE_LEVEL, 37, SLOWBRO
-	dbbw EVOLVE_TRADE, KINGS_ROCK, SLOWKING
+	dbww EVOLVE_TRADE, KINGS_ROCK, SLOWKING
 	dbww EVOLVE_ITEM, HEART_STONE, SLOWKING
 	db 0 ; no more evolutions
 	dbw 1, CURSE
@@ -2289,7 +2289,7 @@ GastlyEvosAttacks:
 	db 0 ; no more level-up moves
 
 HaunterEvosAttacks:
-	dbbw EVOLVE_TRADE, -1, GENGAR
+	dbww EVOLVE_TRADE, -1, GENGAR
 	db 0 ; no more evolutions
 	dbw 1, HYPNOSIS
 	dbw 1, LICK
@@ -2337,7 +2337,7 @@ WrakeEvosAttacks:
 	db 0 ; no more level-up moves
 
 OnixEvosAttacks:
-	dbbw EVOLVE_TRADE, METAL_COAT, STEELIX
+	dbww EVOLVE_TRADE, METAL_COAT, STEELIX
 	dbbw EVOLVE_LEVEL, 38, STEELIX
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
@@ -2571,7 +2571,7 @@ HitmonchanEvosAttacks:
 LickitungEvosAttacks:
 	dbbw EVOLVE_LEVEL, 32, LICKILICKY
 	dbww EVOLVE_ITEM, POISON_STONE, LICKILORD
-	dbbw EVOLVE_TRADE, KINGS_ROCK, LICKILORD
+	dbww EVOLVE_TRADE, KINGS_ROCK, LICKILORD
 	db 0 ; no more evolutions
 	dbw 1, LICK
 	dbw 1, MEGAPHONE
@@ -2668,7 +2668,7 @@ RhyhornEvosAttacks:
 	db 0 ; no more level-up moves
 
 RhydonEvosAttacks:
-	dbbw EVOLVE_TRADE, DRAGON_SCALE, RHYPERIOR ; PLACEHOLDER
+	dbww EVOLVE_TRADE, DRAGON_SCALE, RHYPERIOR ; PLACEHOLDER
 	db 0 ; no more evolutions
 	dbw 1, HORN_ATTACK
 	dbw 1, TAIL_WHIP
@@ -2865,7 +2865,7 @@ KangaskhanEvosAttacks:
 	db 0 ; no more level-up moves
 	
 TrampelEvosAttacks:
-	dbbw EVOLVE_TRADE, METAL_COAT, ARAPHANT
+	dbww EVOLVE_TRADE, METAL_COAT, ARAPHANT
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, GROWL
@@ -2916,7 +2916,7 @@ HorseaEvosAttacks:
 	db 0 ; no more level-up moves
 
 SeadraEvosAttacks:
-	dbbw EVOLVE_TRADE, DRAGON_SCALE, KINGDRA
+	dbww EVOLVE_TRADE, DRAGON_SCALE, KINGDRA
 	db 0 ; no more evolutions
 	dbw 1, BUBBLE
 	dbw 7, SMOKESCREEN
@@ -3120,7 +3120,7 @@ MrMimeEvosAttacks:
 	db 0 ; no more level-up moves
 
 ScytherEvosAttacks:
-	dbbw EVOLVE_TRADE, METAL_COAT, SCIZOR
+	dbww EVOLVE_TRADE, METAL_COAT, SCIZOR
 	dbbw EVOLVE_LEVEL, 41, SCIZOR
 	dbww EVOLVE_ITEM, BLK_AUGURITE, KLEAVOR
 	db 0 ; no more evolutions
@@ -3259,7 +3259,7 @@ MagmortarEvosAttacks:
 	db 0 ; no more level-up moves
 
 PinsirEvosAttacks:
-	dbbw EVOLVE_TRADE, METAL_COAT, TRICULES
+	dbww EVOLVE_TRADE, METAL_COAT, TRICULES
 	dbbw EVOLVE_LEVEL, 42, TRICULES
 	db 0 ; no more evolutions
 	dbw 1, VICEGRIP
@@ -3369,7 +3369,7 @@ LaprasEvosAttacks:
 	db 0 ; no more level-up moves
 
 DittoEvosAttacks:
-	dbbw EVOLVE_TRADE, METAL_COAT, MIMMEO
+	dbww EVOLVE_TRADE, METAL_COAT, MIMMEO
 	db 0 ; no more evolutions
 	dbw 1, TRANSFORM
 	db 0 ; no more level-up moves
@@ -3453,7 +3453,7 @@ FlareonEvosAttacks:
 	db 0 ; no more level-up moves
 
 PorybitEvosAttacks:
-	dbbw EVOLVE_TRADE, UP_GRADE, PORYGON ; PLACEHOLDER
+	dbww EVOLVE_TRADE, UP_GRADE, PORYGON ; PLACEHOLDER
 	db 0 ; no more evolutions
 	dbw 1, CONVERSION2
 	dbw 1, TACKLE
@@ -3468,7 +3468,7 @@ PorybitEvosAttacks:
 	db 0 ; no more level-up moves
 
 PorygonEvosAttacks:
-	dbbw EVOLVE_TRADE, UP_GRADE, PORYGON2
+	dbww EVOLVE_TRADE, UP_GRADE, PORYGON2
 	db 0 ; no more evolutions
 	dbw 1, CONVERSION2
 	dbw 1, TACKLE

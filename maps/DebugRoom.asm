@@ -8,23 +8,23 @@ DebugRoom_MapScripts:
 
 DebugPokemon1Script:
 	opentext
-	getmonname STRING_BUFFER_3, TOTARTLE
+	getmonname STRING_BUFFER_3, RAICHU
 	writetext ReceivedDebugPokemonText
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	promptbutton
-	givepoke TOTARTLE, 47, RARE_CANDY
+	givepoke RAICHU, 47, RARE_CANDY
 	closetext
 	end
 
 DebugPokemon2Script:
 	opentext
-	getmonname STRING_BUFFER_3, DEOXYS
+	getmonname STRING_BUFFER_3, STEELIX
 	writetext ReceivedDebugPokemonText
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	promptbutton
-	givepoke DEOXYS, 31, HEART_STONE
+	givepoke STEELIX, 31, HEART_STONE
 	closetext
 	end
 
@@ -39,11 +39,11 @@ DebugPokemon3Script:
 	faceplayer
 	opentext
 	writetext DebugTextA
-	cry CORSOLAG
+	cry RAICHU
 	pause 15
 	closetext
 	loadvar VAR_BATTLETYPE, BATTLETYPE_SHINY
-	loadwildmon CORSOLAG, 5
+	loadwildmon RAICHU, 5
 	startbattle
 	reloadmapafterbattle
 	end
@@ -56,11 +56,11 @@ DebugPokemon4Script:
 	faceplayer
 	opentext
 	writetext DebugTextB
-	cry CURSOLA
+	cry STEELIX
 	pause 15
 	closetext
 	loadvar VAR_BATTLETYPE, BATTLETYPE_SUICUNE
-	loadwildmon CURSOLA, 70
+	loadwildmon STEELIX, 70
 	startbattle
 	reloadmapafterbattle
 	end
