@@ -30,6 +30,8 @@ LoadSpecialMapPalette:
 	jr z, .desert
 	cp TILESET_CAVE_VOLCANIC
 	jr z, .volcano
+	cp TILESET_SEVII_PORT
+	jr z, .snowy
 	jr .do_nothing
 .darkness
 	call LoadDarknessPalette
@@ -81,7 +83,7 @@ LoadSpecialMapPalette:
 	ret
 	
 .desert
-	ld a, [wTimeOfDay]
+	ld a, [wTimeOfDayPal]
 	and $7
 	cp NITE_F
 	jr z, .do_nothing
@@ -90,6 +92,10 @@ LoadSpecialMapPalette:
 	ret
 	
 .volcano
+	ld a, [wEnvironment]
+	and $7
+	cp ROUTE ; Cinnabar Volcano Summit
+	jr z, .do_nothing
 	call LoadVolcanoPalette
 	scf
 	ret
@@ -183,7 +189,11 @@ MansionPalette2:
 INCLUDE "gfx/tilesets/mansion_2.pal"
 
 LoadSnowyPalette:
-	ld a, [wTimeOfDay]
+	ld a, [wEnvironment]
+	and $7
+	cp INDOOR ; Hall of Fame
+	jr z, .morn_indoor
+	ld a, [wTimeOfDayPal]
 	and $7
 	cp NITE_F
 	jr z, .nite
@@ -192,7 +202,7 @@ LoadSnowyPalette:
 	cp DUSK_F
 	jr z, .dusk
 	scf
-;morn
+.morn_indoor
 	ld a, BANK(wBGPals1)
 	ld de, wBGPals1
 	ld hl, SnowyMornPalette
@@ -285,19 +295,142 @@ INCLUDE "gfx/tilesets/cave_volcanic.pal"
 LoadSpecialNPCPalette:
 	call GetMapTimeOfDay
 	bit IN_DARKNESS_F, a
-	jr z, .do_nothing
+	jr z, .not_darkness
 	ld a, [wStatusFlags]
 	bit STATUSFLAGS_FLASH_F, a
-	jr nz, .do_nothing
+	jr nz, .not_darkness
 
 ;darkness
 	call LoadNPCDarknessPalette
 	scf
 	ret
+	
+.not_darkness
+	ld a, [wMapTileset]
+	cp TILESET_NIHON_OLD
+	jr z, .browngrass
+	cp TILESET_NIHON_SNOWY
+	jp z, LoadNPCsnowygrassPal
+	cp TILESET_CELESTE
+	jp z, LoadNPCCelestePal
 
 .do_nothing
 	and a
 	ret
+
+.browngrass
+	ld a, [wTimeOfDayPal]
+	and $7
+	cp NITE_F
+	jr z, .nite
+	cp DAY_F
+	jr z, .day
+	cp DUSK_F
+	jr z, .dusk
+	scf
+; morn
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCBrownGrassPaletteMorn
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.day
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCBrownGrassPaletteDay
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.nite
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCBrownGrassPaletteNite
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.dusk
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCBrownGrassPaletteDusk
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+
+NPCBrownGrassPalette:
+INCLUDE "gfx/overworld/npc_sprites_browngrass.pal"
+	
+LoadNPCsnowygrassPal:
+	ld a, [wTimeOfDayPal]
+	and $7
+	cp NITE_F
+	jr z, .nite
+	cp DAY_F
+	jr z, .day
+	cp DUSK_F
+	jr z, .dusk
+	scf
+; morn
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCSnowyPaletteMorn
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.day
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCSnowyPaletteDay
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.nite
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCSnowyPaletteNite
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.dusk
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCSnowyPaletteDusk
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+
+NPCSnowyPalette:
+INCLUDE "gfx/overworld/npc_sprites_snowy.pal"
+	
+LoadNPCCelestePal:
+	ld a, [wTimeOfDayPal]
+	and $7
+	cp NITE_F
+	jr z, .nite
+	cp DAY_F
+	jr z, .day
+	cp DUSK_F
+	jr z, .dusk
+	scf
+; morn
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCCelPaletteMorn
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.day
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCCelPaletteDay
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.nite
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCCelPaletteNite
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+.dusk
+	ld a, BANK(wOBPals1)
+	ld de, wOBPals1
+	ld hl, NPCCelPaletteDusk
+	ld bc, 8 palettes
+	jp FarCopyWRAM
+
+NPCCelestePalette:
+INCLUDE "gfx/overworld/npc_sprites_celeste.pal"
 
 LoadNPCDarknessPalette:
 	ld a, BANK(wOBPals1)

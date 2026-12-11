@@ -145,7 +145,7 @@ ENDM
 	map_attributes SilverCaveOutside, SILVER_CAVE_OUTSIDE, $2c, EAST
 	connection east, Route28, ROUTE_28, 9
 
-	map_attributes Route26, ROUTE_26, $05, WEST
+	map_attributes Route26, ROUTE_26, $90, WEST
 	connection west, Route27, ROUTE_27, 45
 
 	map_attributes Route27, ROUTE_27, $35, WEST | EAST
@@ -749,19 +749,26 @@ ENDM
 	map_attributes CitrineCity, CITRINE_CITY, $43, SOUTH ; Bank 2
 	connection south, BrunswickTrail, BRUNSWICK_TRAIL, -24
 	
+	map_attributes CitrineMart, CITRINE_MART, $00, 0
+	map_attributes CitrinePokecenter1F, CITRINE_POKECENTER_1F, $00, 0
+	map_attributes CitrineTradebackHouse, CITRINE_TRADEBACK_HOUSE, $00, 0
+	map_attributes CitrinePort, CITRINE_PORT, $00, 0
+	
+	; Celeste
+	map_attributes CitrineCelesteGate, CITRINE_CELESTE_GATE, $00, 0
+	map_attributes CelesteHill, CELESTE_HILL, $4D, 0 ; Bank 2
+	map_attributes CelesteHillOutside, CELESTE_HILL_OUTSIDE, $4D, 0 ; Bank 2
+	map_attributes CelesteHillCave, CELESTE_HILL_CAVE, $02, 0 ; Bank 2
+	
+	; Brunswick
 	map_attributes BrunswickTrail, BRUNSWICK_TRAIL, $43, NORTH
 	connection north, CitrineCity, CITRINE_CITY, 24
 	
-	map_attributes BrunswickGlade, BRUNSWICK_GLADE, $00, 0 ; Bank 2
-	map_attributes BrunswickGrotto, BRUNSWICK_GROTTO, $00, 0 ; Bank 2
+	map_attributes BrunswickGlade, BRUNSWICK_GLADE, $4D, 0 ; Bank 2
+	map_attributes BrunswickGrotto, BRUNSWICK_GROTTO, $4D, 0 ; Bank 2
 	map_attributes GarnetCavern1F, GARNET_CAVERN_1F, $4D, 0 ; Bank 2
 	map_attributes GarnetCavern2F, GARNET_CAVERN_2F, $06, 0 ; Bank 2
-	map_attributes GarnetCavernB1F, GARNET_CAVERN_B1F, $00, 0 ; Bank 2
-	
-	; Celeste
-	map_attributes CelesteHill, CELESTE_HILL, $4D, 0 ; Bank 2
-	map_attributes CelesteHillOutside, CELESTE_HILL_OUTSIDE, $4D, 0 ; Bank 2
-	map_attributes CelesteHillCave, CELESTE_HILL_CAVE, $00, 0 ; Bank 2
+	map_attributes GarnetCavernB1F, GARNET_CAVERN_B1F, $4D, 0 ; Bank 2
 	
 	; Sevii Island Sizzle Reel
 	map_attributes FarawayIslandOutside, FARAWAY_ISLAND_OUTSIDE, $00, 0 ; Bank 2
@@ -807,11 +814,22 @@ ENDM
 	map_attributes ResortGorgeous, RESORT_GORGEOUS, $07, 0
 	map_attributes LostCave, LOST_CAVE, $00, 0
 	
-	map_attributes SixIsland, SIX_ISLAND, $00, 0
-	map_attributes WaterPath, WATER_PATH, $00, 0
-	map_attributes RuinValley, RUIN_VALLEY, $00, 0
+	map_attributes SixIsland, SIX_ISLAND, $07, EAST
+	connection east, WaterPath, WATER_PATH, -8
+	
+	map_attributes WaterPath, WATER_PATH, $07, NORTH | SOUTH | WEST 
+	connection north, GreenPath, GREEN_PATH, -19
+	connection south, RuinValley, RUIN_VALLEY, -20
+	connection west, SixIsland, SIX_ISLAND, 8
+	
+	map_attributes RuinValley, RUIN_VALLEY, $09, NORTH
+	connection north, WaterPath, WATER_PATH, 20
+	
 	map_attributes DottedHole, DOTTED_HOLE, $00, 0
-	map_attributes GreenPath, GREEN_PATH, $00, 0
+	map_attributes GreenPath, GREEN_PATH, $07, SOUTH ; NORTH | SOUTH
+	connection south, WaterPath, WATER_PATH, 19
+	
+	
 	map_attributes PatternBush, PATTERN_BUSH, $00, 0
 	map_attributes OutcastIsland, OUTCAST_ISLAND, $00, 0
 	map_attributes AlteringCave, ALTERING_CAVE, $00, 0
@@ -832,22 +850,27 @@ ENDM
 	map_attributes WinnersPathOutside, WINNERS_PATH_OUTSIDE, $05, NORTH
 	connection north, Route66, ROUTE_66, 0
 	
-	map_attributes SilentHills, SILENT_HILLS, $05, EAST | WEST ; Add Prince connections later
+	map_attributes SilentHills, SILENT_HILLS, $05, NORTH | EAST | WEST ; Add Prince connections later
+	connection north, JadeRoute, JADE_ROUTE, 0
 	connection west, Route49, ROUTE_49, 0
 	connection east, Route66, ROUTE_66, 0
 	
+	map_attributes JadeRoute, JADE_ROUTE, $05, NORTH | SOUTH
+	connection north, JadeTown, JADE_TOWN, 0
+	connection south, SilentHills, SILENT_HILLS, 0
+	
 	map_attributes Route49, ROUTE_49, $05, EAST | WEST
-	connection west, Route49_2, ROUTE_49_2, -10
+	connection west, Route49_2, ROUTE_49_2, -9
 	connection east, SilentHills, SILENT_HILLS, 0
 	
 	map_attributes Route49_2, ROUTE_49_2, $05, EAST
-	connection east, Route49, ROUTE_49, 10
+	connection east, Route49, ROUTE_49, 9
 	
 	map_attributes Route66, ROUTE_66, $05, WEST | SOUTH
 	connection south, WinnersPathOutside, WINNERS_PATH_OUTSIDE, 0
 	connection west, SilentHills, SILENT_HILLS, 0
 	
-	map_attributes QuietCave, QUIET_CAVE, $01, 0
+	map_attributes QuietCave, QUIET_CAVE, $0F, 0
 	map_attributes BlueLab, BLUE_LAB, $00, 0
 	map_attributes SilentHillsPokecenter1F, SILENT_HILLS_POKECENTER_1F, $00, 0
 	map_attributes SilversHouse, SILVERS_HOUSE, $00, 0
@@ -951,6 +974,26 @@ ENDM
 	map_attributes WhiteCity, WHITE_CITY, $01, 0 ; this is on its own for now. add connections later.
 	map_attributes Route66WhiteCityGate, ROUTE_66_WHITE_CITY_GATE, $00, 0
 	
+	map_attributes JadeTown, JADE_TOWN, $05, NORTH | SOUTH
+	connection north, MtSilver, MT_SILVER, 0
+	connection south, JadeRoute, JADE_ROUTE, 0
+	
+	map_attributes MtSilver, MT_SILVER, $C3, SOUTH
+	connection south, JadeTown, JADE_TOWN, 0
+	
 	map_attributes SinjohRuinsExterior, SINJOH_RUINS_EXTERIOR, $00, 0
 	map_attributes SinjohRuinsInterior, SINJOH_RUINS_EXTERIOR, $00, 0
+	
+	map_attributes CinnabarVolcanoFloors, CINNABAR_VOLCANO_FLOORS, $4D, 0
+	map_attributes CinnabarVolcano4F, CINNABAR_VOLCANO_4F, $06, 0
+	map_attributes CinnabarVolcanoSummit, CINNABAR_VOLCANO_SUMMIT, $1D, 0
+	map_attributes CinnabarVolcanoB2FGym, CINNABAR_VOLCANO_B2F_GYM, $0C, 0
+	
+	map_attributes MtSilverInterior1F, MT_SILVER_INTERIOR_1F, $09, 0
+	map_attributes MtSilverInterior2F, MT_SILVER_INTERIOR_2F, $09, 0
+	map_attributes MtSilverInterior3F, MT_SILVER_INTERIOR_3F, $02, 0
+	map_attributes MtSilver2FOutside, MT_SILVER_2F_OUTSIDE, $B2, 0
+	map_attributes MtSilver3FOutside, MT_SILVER_3F_OUTSIDE, $25, 0
+	map_attributes MtSilverSummit, MT_SILVER_SUMMIT, $81, 0
+	map_attributes MtSilverItemRooms, MT_SILVER_ITEM_ROOMS, $09, 0
 	

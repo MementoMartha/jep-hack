@@ -139,8 +139,13 @@
 	RGB 31,18,00, 26,09,00
 
 ; Celeste	
+	RGB 21,21,21, 13,13,13
+	RGB 11,11,19, 07,07,12 ; PREDEFPAL_CELESTE
+	RGB 24,17,17, 14,11,13
+	
+; Brunswick. This can just be a copy of Citrine, nothing here will actually use the roof colors.
 	RGB 31,26,00, 29,18,00
-	RGB 16,14,06, 14,09,07 ; PREDEFPAL_CELESTE
+	RGB 16,14,06, 14,09,07 ; PREDEFPAL_CITRINE
 	RGB 31,18,00, 26,09,00
 	
 ; These're all temporary shush
@@ -225,3 +230,13 @@
 	RGB 27,28,31, 24,24,26 ; morn/day
 	RGB 13,12,24, 11,09,22 ; nite
 	RGB 31,20,18, 27,17,15 ; dusk
+
+; group 37 (Jade Town)
+	RGB 02,22,10, 14,16,05 ; morn/day
+	RGB 02,11,10, 07,08,05 ; nite
+	RGB 11,16,09, 14,11,05 ; dusk
+	
+; group 38 (New Mt Silver)
+	RGB 21,21,25, 16,16,16 ; morn/day
+	RGB 13,13,13, 07,07,07 ; nite
+	RGB 24,15,15, 18,11,09 ; dusk

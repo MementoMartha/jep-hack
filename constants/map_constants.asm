@@ -196,6 +196,10 @@ ENDM
 	map_const SEAFOAM_ISLANDS_B2F,						   10, 10 ; 11
 	map_const SEAFOAM_ISLANDS_B3F,						   10, 10 ; 12
 	map_const SEAFOAM_ISLANDS_B4F,						   10, 10 ; 13
+	map_const CINNABAR_VOLCANO_FLOORS,					   20, 19 ; 14
+	map_const CINNABAR_VOLCANO_4F,						   10,  9 ; 15
+	map_const CINNABAR_VOLCANO_SUMMIT,					   10, 18 ; 16
+	map_const CINNABAR_VOLCANO_B2F_GYM,					   10, 18 ; 17
 	endgroup
 
 	newgroup CERULEAN                                             ;  7
@@ -553,18 +557,26 @@ ENDM
 	newgroup CITRINE ; 27
 	; This doesn't have all the maps, just the bones
 	map_const CITRINE_CITY,					20, 18 ; 1
-	map_const BRUNSWICK_TRAIL,				32, 14 ; 2
-	map_const BRUNSWICK_GLADE,				10, 10 ; 3
-	map_const BRUNSWICK_GROTTO,				10, 10 ; 4
-	map_const GARNET_CAVERN_1F,				17, 11 ; 5
-	map_const GARNET_CAVERN_2F,				17, 11 ; 6
-	map_const GARNET_CAVERN_B1F,			10, 10 ; 7
+	map_const CITRINE_MART,					 4,  4 ; 8
+	map_const CITRINE_POKECENTER_1F,		 5,  4 ; 9
+	map_const CITRINE_TRADEBACK_HOUSE,		 4,  4 ; 10
+	map_const CITRINE_PORT,					10,  9 ; 11
 	endgroup
 	
-	newgroup CELESTE ; 27
-	map_const CELESTE_HILL,					11, 11 ; 8
-	map_const CELESTE_HILL_OUTSIDE,			20, 20 ; 9
-	map_const CELESTE_HILL_CAVE,			10, 10 ; 10
+	newgroup CELESTE
+	map_const CITRINE_CELESTE_GATE,			 5,  4 ; 1
+	map_const CELESTE_HILL,					11, 11 ; 2
+	map_const CELESTE_HILL_OUTSIDE,			20, 20 ; 3
+	map_const CELESTE_HILL_CAVE,			20, 18 ; 4
+	endgroup
+	
+	newgroup BRUNSWICK
+	map_const BRUNSWICK_TRAIL,				32, 14 ; 2
+	map_const BRUNSWICK_GLADE,				19, 20 ; 3
+	map_const BRUNSWICK_GROTTO,				15, 12 ; 4
+	map_const GARNET_CAVERN_1F,				17, 11 ; 5
+	map_const GARNET_CAVERN_2F,				17, 11 ; 6
+	map_const GARNET_CAVERN_B1F,			17, 11 ; 7
 	endgroup
 
 	; Like Citrine, this doesn't have all the houses yet...
@@ -613,10 +625,10 @@ ENDM
 	
 	newgroup SIX_ISLAND ; 33
 	map_const SIX_ISLAND,							10, 18 ; 1
-	map_const WATER_PATH,							10, 45 ; 2
-	map_const RUIN_VALLEY,							10, 10 ; 3
+	map_const WATER_PATH,							10, 27 ; 2
+	map_const RUIN_VALLEY,							30, 18 ; 3
 	map_const DOTTED_HOLE,							10, 10 ; 4
-	map_const GREEN_PATH,							10, 10 ; 5
+	map_const GREEN_PATH,							30, 9  ; 5
 	map_const PATTERN_BUSH,							10, 10 ; 6
 	map_const OUTCAST_ISLAND,						10, 10 ; 7
 	map_const ALTERING_CAVE,						18, 15 ; 8
@@ -655,6 +667,7 @@ ENDM
 	map_const ROUTE_49_OLD_CITY_GATE_1F,					5,  4 ; 15
 	map_const ROUTE_49_OLD_CITY_GATE_2F,					4,  3 ; 16
 	map_const BLUE_LAB,									   12, 10 ; 17
+	map_const JADE_ROUTE,								   10,  4 ; 18
 	endgroup
 	
 	newgroup OLD_CITY
@@ -727,6 +740,21 @@ ENDM
 	newgroup WHITE_CITY                                           ; 43
 	map_const WHITE_CITY,                           	   30, 27 ; 1
 	map_const ROUTE_66_WHITE_CITY_GATE,					    5,  4 ; 2
+	endgroup
+	
+	newgroup JADE_TOWN                                           ; 44
+	map_const JADE_TOWN,   	                        	  10,  11 ; 1
+	endgroup
+	
+	newgroup MT_SILVER                                           ; 45
+	map_const MT_SILVER,								  10,  13 ; 1
+	map_const MT_SILVER_INTERIOR_1F,					  15,  18 ; 2
+	map_const MT_SILVER_INTERIOR_2F,					  20,  18 ; 3
+	map_const MT_SILVER_INTERIOR_3F,					  15,  18 ; 4
+	map_const MT_SILVER_2F_OUTSIDE,						  25,  10 ; 5
+	map_const MT_SILVER_3F_OUTSIDE,						  15,  18 ; 6
+	map_const MT_SILVER_SUMMIT,							  10,  18 ; 7
+	map_const MT_SILVER_ITEM_ROOMS,						  10,  18 ; 8
 	endgroup
 	
 DEF NUM_MAP_GROUPS EQU const_value ; 41

@@ -166,6 +166,7 @@ GuideGentsHouse_Blocks:
 CherrygroveEvolutionSpeechHouse_Blocks:
 Route30BerryHouse_Blocks:
 LakeOfRageTraderHouse_Blocks:
+CitrineTradebackHouse_Blocks:
 	INCBIN "maps/House1.ablk"
 
 SafariZoneFuchsiaGateBeta_Blocks:
@@ -183,6 +184,7 @@ Route5SaffronGate_Blocks:
 ViridianForestViridianGate_Blocks:
 ViridianForestPewterGate_Blocks:
 Route49OldCityGate_Blocks:
+CitrineCelesteGate_Blocks:
 	INCBIN "maps/NorthSouthGate.ablk"
 
 CinnabarIsland_Blocks:
@@ -1074,6 +1076,7 @@ Route10Pokecenter1F_Blocks:
 LavenderPokecenter1F_Blocks:
 SaffronPokecenter1F_Blocks:
 CinnabarPokecenter1F_Blocks:
+CitrinePokecenter1F_Blocks:
 	INCBIN "maps/KantoPokecenter1F.ablk"
 
 KantoPokecenter2F_Blocks:
@@ -1367,3 +1370,51 @@ CelesteHillOutside_Blocks:
 
 CelesteHillCave_Blocks:
 	INCBIN "maps/CelesteHillCave.ablk"
+
+CitrineMart_Blocks:
+	INCBIN "maps/CitrineMart.ablk"
+	
+CitrinePort_Blocks:
+	INCBIN "maps/SeagallopPort.ablk"
+	
+JadeRoute_Blocks:
+	INCBIN "maps/RouteToJade.ablk"
+
+JadeTown_Blocks:
+	INCBIN "maps/JadeTown.ablk"
+
+MtSilver_Blocks:
+	INCBIN "maps/MtSilverExteriorNew.ablk"
+	
+CinnabarVolcanoSummit_Blocks:
+	INCBIN "Maps/CinnabarVolcanoSummit.ablk"
+	
+CinnabarVolcanoFloors_Blocks:
+	INCBIN "Maps/CinnabarVolcanoMainFloors.ablk"
+	
+CinnabarVolcano4F_Blocks:
+	INCBIN "Maps/CinnabarVolcano4F.ablk"
+	
+CinnabarVolcanoB2FGym_Blocks:
+	INCBIN "Maps/CinnabarVolcanoB2FGym.ablk"
+	
+MtSilverInterior1F_Blocks:
+	INCBIN "Maps/MtSilverInterior1F.ablk"
+	
+MtSilverInterior2F_Blocks:
+	INCBIN "Maps/MtSilverInterior2F.ablk"
+	
+MtSilverInterior3F_Blocks:
+	INCBIN "Maps/MtSilverInterior3F.ablk"
+
+MtSilver2FOutside_Blocks:
+	INCBIN "Maps/MtSilver2FOutside.ablk"
+
+MtSilver3FOutside_Blocks:
+	INCBIN "Maps/MtSilver3FOutside.ablk"
+	
+MtSilverSummit_Blocks:
+	INCBIN "Maps/MtSilverSummit.ablk"
+	
+MtSilverItemRooms_Blocks:
+	INCBIN "Maps/MtSilverItemRooms.ablk"

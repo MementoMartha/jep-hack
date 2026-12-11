@@ -32,6 +32,7 @@ OutdoorSprites:
 	dw CherrygroveGroupSprites
 	dw CitrineGroupSprites
 	dw CelesteGroupSprites
+	dw BrunswickGroupSprites
 	dw OneIslandGroupSprites
 	dw TwoIslandGroupSprites
 	dw ThreeIslandGroupSprites
@@ -50,12 +51,15 @@ OutdoorSprites:
 	dw BlueForestGroupSprites
 	dw AventurineCityGroupSprites
 	dw WhiteCityGroupSprites
+	dw JadeTownGroupSprites
+	dw MtSilverGroupSprites
 	assert_table_length NUM_MAP_GROUPS
 
 ; Since these areas aren't done yet, their outdoor sprites will just use Pallet's.
 ; Change as apt later. Right now, it's a space-saver.
 CitrineGroupSprites:
 CelesteGroupSprites:
+BrunswickGroupSprites:
 PalletGroupSprites:
 	db SPRITE_SUICUNE
 	db SPRITE_SILVER_TROPHY
@@ -757,6 +761,8 @@ NavelRockGroupSprites:
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
 
+JadeTownGroupSprites: ; do these need to be shared? All I know is they're right next to eachother.
+MtSilverGroupSprites: ; Same question as above.
 SilentHillsGroupSprites:
 	; 12 non-walking filler sprites
 	db SPRITE_SUICUNE
@@ -769,7 +775,7 @@ SilentHillsGroupSprites:
 	db SPRITE_FISHER
 	db SPRITE_BIG_LAPRAS
 	db SPRITE_BIG_ONIX
-	db SPRITE_SUDOWOODO
+	db SPRITE_RED
 	db SPRITE_RIVAL
 	; 9 walking sprites
 	db SPRITE_COOLTRAINER_M

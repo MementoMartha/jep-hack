@@ -8,12 +8,12 @@ DebugRoom_MapScripts:
 
 DebugPokemon1Script:
 	opentext
-	getmonname STRING_BUFFER_3, CORSOLAG
+	getmonname STRING_BUFFER_3, TOTARTLE
 	writetext ReceivedDebugPokemonText
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	promptbutton
-	givepoke CORSOLAG, 37, RARE_CANDY
+	givepoke TOTARTLE, 47, RARE_CANDY
 	closetext
 	end
 
@@ -211,6 +211,7 @@ DebugItemScript:
 	giveitem HELIX_FOSSIL, 2
 	giveitem OLD_AMBER, 2
 	giveitem COIN_CASE
+	giveitem TM_HEADBUTT, 99
 ;	giveitem HM_STRONG_ARM
 ;	giveitem HM_WATER_SPORT
 	givecoins 2500
@@ -421,6 +422,7 @@ DebugRoom_MapEvents:
 	warp_event 33, 33, CITRINE_CITY, 1 ; southeast warp
 	warp_event  5,  3, HAUNTED_HOUSE_FOYER, 1
 	warp_event 34, 11, WINNERS_PATH, 3
+	warp_event  6, 29, CINNABAR_VOLCANO_FLOORS, 1
 
 	def_coord_events
 
