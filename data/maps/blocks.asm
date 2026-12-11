@@ -1387,34 +1387,34 @@ MtSilver_Blocks:
 	INCBIN "maps/MtSilverExteriorNew.ablk"
 	
 CinnabarVolcanoSummit_Blocks:
-	INCBIN "Maps/CinnabarVolcanoSummit.ablk"
+	INCBIN "maps/CinnabarVolcanoSummit.ablk"
 	
 CinnabarVolcanoFloors_Blocks:
-	INCBIN "Maps/CinnabarVolcanoMainFloors.ablk"
+	INCBIN "maps/CinnabarVolcanoMainFloors.ablk"
 	
 CinnabarVolcano4F_Blocks:
-	INCBIN "Maps/CinnabarVolcano4F.ablk"
+	INCBIN "maps/CinnabarVolcano4F.ablk"
 	
 CinnabarVolcanoB2FGym_Blocks:
-	INCBIN "Maps/CinnabarVolcanoB2FGym.ablk"
+	INCBIN "maps/CinnabarVolcanoB2FGym.ablk"
 	
 MtSilverInterior1F_Blocks:
-	INCBIN "Maps/MtSilverInterior1F.ablk"
+	INCBIN "maps/MtSilverInterior1F.ablk"
 	
 MtSilverInterior2F_Blocks:
-	INCBIN "Maps/MtSilverInterior2F.ablk"
+	INCBIN "maps/MtSilverInterior2F.ablk"
 	
 MtSilverInterior3F_Blocks:
-	INCBIN "Maps/MtSilverInterior3F.ablk"
+	INCBIN "maps/MtSilverInterior3F.ablk"
 
 MtSilver2FOutside_Blocks:
-	INCBIN "Maps/MtSilver2FOutside.ablk"
+	INCBIN "maps/MtSilver2FOutside.ablk"
 
 MtSilver3FOutside_Blocks:
-	INCBIN "Maps/MtSilver3FOutside.ablk"
+	INCBIN "maps/MtSilver3FOutside.ablk"
 	
 MtSilverSummit_Blocks:
-	INCBIN "Maps/MtSilverSummit.ablk"
+	INCBIN "maps/MtSilverSummit.ablk"
 	
 MtSilverItemRooms_Blocks:
-	INCBIN "Maps/MtSilverItemRooms.ablk"
+	INCBIN "maps/MtSilverItemRooms.ablk"
